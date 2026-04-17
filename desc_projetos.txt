@@ -1,0 +1,15 @@
+Desenvolvi um downloader de vídeos do YouTube em Python, utilizando a biblioteca pytubefix para extração e gerenciamento dos conteúdos. A aplicação permite ao usuário inserir um link, visualizar as resoluções disponíveis e selecionar a qualidade desejada para download.
+
+O sistema realiza o download do vídeo na resolução escolhida e do áudio na melhor qualidade disponível, utilizando o FFmpeg para realizar a mesclagem e gerar um arquivo final no formato .mp4.
+
+Implementei tratamento de erros para lidar com cenários como links inválidos ou conteúdos indisponíveis, tornando a aplicação mais robusta. Os arquivos são salvos por padrão na pasta de Downloads, com possibilidade de escolha de diretório pelo usuário.
+
+
+
+
+
+Desenvolvi um gerador de senhas em Python com interface gráfica utilizando Tkinter. A aplicação permite ao usuário personalizar completamente a geração de senhas, escolhendo os tipos de caracteres (letras, números e símbolos) e definindo o tamanho desejado.
+
+Implementei uma lógica própria para garantir maior consistência e segurança, assegurando que a senha gerada contenha pelo menos um caractere de cada tipo selecionado pelo usuário. Além disso, o sistema possui validações, como tamanho mínimo de 6 caracteres, evitando combinações fracas.
+
+A interface foi projetada para ser simples e intuitiva, incluindo funcionalidades como cópia rápida da senha gerada para a área de transferência, melhorando a experiência de uso.

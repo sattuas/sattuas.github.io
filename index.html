@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+</head>
+<body class="bg-neutral-800 bg-[url(images/wallpaper.jpg)] text-white">
+    <main class="m-auto container flex flex-col gap-7">
+
+        <section class="flex flex-col gap-3 items-center text-2xl text-center">
+            <img class="w-50" src="images/avatar.png" alt="avatar">
+            <h1 class="text-5xl text-center">Dev Raphael</h1>
+            <p>Olá! Me chamo Raphael e estou iniciando no desenvolvimento web. Principalmente na parte do back-end. Aqui você poderá encontrar alguns dos meus trabalhos.</p>
+        </section>
+
+        <section class="flex flex-col gap-6">
+            <h2 class="inline-block text-5xl text-center mb-3">Projetos</h2>
+
+            <div class="bg-black flex flex-col gap-5 p-5">
+                <h3 class="text-4xl text-blue-400 hover:text-blue-200 underline"><a href="">Gerador de Senhas</a></h3>
+
+                <img src="images/pw_generator_interface.png" alt="">
+            </div>
+        </section>
+
+        <section>
+            <h2>Habilidades</h2>
+            <div>
+                <img class="w-20" src="images/python-svgrepo-com.svg" alt="">
+                <img class="w-20" src="images/django-svgrepo-com.svg" alt="">
+                <img class="w-20" src="images/laravel-svgrepo-com.svg" alt="">
+                <img class="w-20" src="images/php01-svgrepo-com.svg" alt="">
+                <img class="w-20" src="images/mysql-svgrepo-com.svg" alt="">
+            </div>
+        </section>
+
+        <section>
+            <h2>Em aprendizado</h2>
+            <p>No momento estou aprendendo...</p>
+        </section>
+
+        <section class="flex flex-col gap-3">
+            <h2 class="text-5xl text-center">Contato</h2>
+            <form action="">
+                <label for="email">E-mail</label>
+                <input id="email" type="email">
+
+                <label for="subject">Assunto</label>
+                <input id="subject" type="text">
+
+                <label for="message">Mensagem</label>
+                <input id="message" type="text">
+            </form>
+        </section>
+    </main>
+</body>
+</html>
