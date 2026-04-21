@@ -3,57 +3,150 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+    <style>
+        .font-vt323 {
+            font-family: 'VT323', monospace;
+        }
+    </style>
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
-<body class="bg-neutral-800 bg-[url(images/wallpaper.jpg)] text-white">
+<body class="bg-neutral-800 bg-[url(images/xp.jpg)] bg-cover bg-center bg-no-repeat text-white font-vt323">
     <main class="m-auto container flex flex-col gap-7">
 
-        <section class="flex flex-col gap-3 items-center text-2xl text-center">
+        <section class="flex flex-col gap-3 items-center text-2xl text-center bg-neutral-300 border-solid border-3 border-l-white border-t-white border-r-black border-b-black">
+            <div class="flex justify-between items-center px-2 w-[100%] h-10 bg-gradient-to-r from-blue-800 to-blue-500">
+                <h1 class="text-3xl">Sobre mim</h1>
+                <div class="flex text-2xl">
+                    <div class="flex items-center justify-center text-black bg-neutral-300 h-7 w-7 border-l-white border-t-white border-r-black border-b-black border-2">_</div>
+                    <div class="flex items-center justify-center text-black bg-neutral-300 h-7 w-7 border-l-white border-t-white border-r-black border-b-black border-2">□</div>
+                    <div class="flex items-center justify-center text-black bg-neutral-300 h-7 w-7 border-l-white border-t-white border-r-black border-b-black border-2">x</div>
+                </div>
+            </div>
             <img class="w-50" src="images/avatar.png" alt="avatar">
-            <h1 class="text-5xl text-center">Dev Raphael</h1>
-            <p>Olá! Me chamo Raphael e estou iniciando no desenvolvimento web. Principalmente na parte do back-end. Aqui você poderá encontrar alguns dos meus trabalhos.</p>
+            <p class="text-black m-2">Olá! Me chamo Raphael e estou iniciando no desenvolvimento web. Principalmente na parte do back-end. Aqui você poderá encontrar alguns dos meus trabalhos.</p>
+
+            <div class="flex gap-10 pb-8">
+                <a href="https://github.com/sattuas">
+                    <img class="w-20" src="images/github.svg" alt="">
+                </a>
+                <a href="">
+                    <img class="w-20" src="images/linkedin.svg" alt="">
+                </a>
+                <a href="mailto:devraphamelo@gmail.com">
+                    <img class="w-20" src="images/email.svg" alt="">
+                </a>
+                <a href="https://wa.me/5522999165488" target="_blank">
+                    <img class="w-20" src="images/whatsapp.svg" alt="">
+                </a>
+            </div>
         </section>
 
-        <section class="flex flex-col gap-6">
-            <h2 class="inline-block text-5xl text-center mb-3">Projetos</h2>
+        <section class="flex flex-col gap-6 bg-neutral-300 border-l-white border-t-white border-r-black border-b-black border-3 pb-10">
+            
+            <div class="flex justify-between items-center px-2 w-[100%] h-10 bg-gradient-to-r from-blue-800 to-blue-500">
+                <h1 class="text-3xl">Projetos</h1>
+                <div class="flex text-2xl">
+                    <div class="flex items-center justify-center text-black bg-neutral-300 h-7 w-7 border-l-white border-t-white border-r-black border-b-black border-2">_</div>
+                    <div class="flex items-center justify-center text-black bg-neutral-300 h-7 w-7 border-l-white border-t-white border-r-black border-b-black border-2">□</div>
+                    <div class="flex items-center justify-center text-black bg-neutral-300 h-7 w-7 border-l-white border-t-white border-r-black border-b-black border-2">x</div>
+                </div>
+            </div>
 
-            <div class="bg-black flex flex-col gap-5 p-5">
+            <div class="project-text m-auto flex flex-col items-center p-5 gap-5 bg-white border-t-black border-l-black border-r-white border-b-white border-2 text-black text-xl">
+                <img class="w-100 border-3 border-l-white border-t-white border-b-black border-r-black" src="images/pw_generator_interface.png" alt="">
                 <h3 class="text-4xl text-blue-400 hover:text-blue-200 underline"><a href="">Gerador de Senhas</a></h3>
 
-                <img src="images/pw_generator_interface.png" alt="">
+                <p class="hidden">Desenvolvi um gerador de senhas em Python com interface gráfica utilizando Tkinter. A aplicação permite ao usuário personalizar completamente a geração de senhas, escolhendo os tipos de caracteres (letras, números e símbolos) e definindo o tamanho desejado.</p>
+
+                <p class="hidden">Implementei uma lógica própria para garantir maior consistência e segurança, assegurando que a senha gerada contenha pelo menos um caractere de cada tipo selecionado pelo usuário. Além disso, o sistema possui validações, como tamanho mínimo de 6 caracteres, evitando combinações fracas.</p>
+
+                <p class="hidden">A interface foi projetada para ser simples e intuitiva, incluindo funcionalidades como cópia rápida da senha gerada para a área de transferência, melhorando a experiência de uso.</p>
+
+                <button class="bg-neutral-300 border-t-white border-l-white border-r-black border-b-black text-black border-2 cursor-pointer">
+                    <div id="readmore" class="py-1 px-4 m-0.5 border-transparent hover:border-gray-600 hover:border-dashed border-2">
+                        Ler mais...
+                    </div>
+                </button>
+
             </div>
         </section>
 
-        <section>
-            <h2>Habilidades</h2>
-            <div>
-                <img class="w-20" src="images/python-svgrepo-com.svg" alt="">
-                <img class="w-20" src="images/django-svgrepo-com.svg" alt="">
-                <img class="w-20" src="images/laravel-svgrepo-com.svg" alt="">
-                <img class="w-20" src="images/php01-svgrepo-com.svg" alt="">
-                <img class="w-20" src="images/mysql-svgrepo-com.svg" alt="">
+        <section class="flex flex-col gap-6 bg-neutral-300 border-l-white border-t-white border-r-black border-b-black border-3 pb-10">
+            <div class="flex justify-between items-center px-2 w-[100%] h-10 bg-gradient-to-r from-blue-800 to-blue-500">
+                <h1 class="text-3xl">Habilidades</h1>
+                <div class="flex text-2xl">
+                    <div class="flex items-center justify-center text-black bg-neutral-300 h-7 w-7 border-l-white border-t-white border-r-black border-b-black border-2">_</div>
+                    <div class="flex items-center justify-center text-black bg-neutral-300 h-7 w-7 border-l-white border-t-white border-r-black border-b-black border-2">□</div>
+                    <div class="flex items-center justify-center text-black bg-neutral-300 h-7 w-7 border-l-white border-t-white border-r-black border-b-black border-2">x</div>
+                </div>
+            </div>
+            <div class="m-auto container grid grid-cols-3 grid-row-3 lg:grid-cols-6 lg:grid-row-6 place-items-center gap-10">
+                <a href="https://drive.google.com/file/d/1zvr2KzbbaJ6QLNXhtosfOC59ikHfxQrJ/view?usp=sharing" target="_blank">
+                    <div class="flex flex-col items-center max-w-40 p-5 border-transparent border-2 hover:border-solid hover:border-black hover:border-2">
+                        <img class="w-20" src="images/python.svg" alt="">
+                        <h3 class="text-black">Python.png</h3>
+                    </div>
+                </a>
+                <div class="flex flex-col items-center max-w-40 p-5 border-transparent border-2 hover:border-solid hover:border-black hover:border-2">
+                    <img class="w-20" src="images/django.svg" alt="">
+                    <h3 class="text-black">Django.png</h3>
+                </div>
+                <div class="flex flex-col items-center max-w-40 p-5 border-transparent border-2 hover:border-solid hover:border-black hover:border-2">
+                    <img class="w-20" src="images/laravel.svg" alt="">
+                    <h3 class="text-black">Laravel.png</h3>
+                </div>
+                <a href="https://drive.google.com/file/d/1yocGPza520Z8HYKQDjfBTbtcBP5UaiZv/view?usp=drive_link" target="_blank">
+                    <div class="flex flex-col items-center max-w-40 p-5 border-transparent border-2 hover:border-solid hover:border-black hover:border-2">
+                        <img class="w-20" src="images/php.svg" alt="">
+                        <h3 class="text-black">PHP.png</h3>
+                    </div>
+                </a>
+                <div class="flex flex-col items-center max-w-40 p-5 border-transparent border-2 hover:border-solid hover:border-black hover:border-2">
+                    <img class="w-20" src="images/mysql.svg" alt="">
+                    <h3 class="text-black">Mysql.png</h3>
+                </div>
+                <div class="flex flex-col items-center max-w-40 p-5 border-transparent border-2 hover:border-solid hover:border-black hover:border-2">
+                    <img class="w-20" src="images/javascript.svg" alt="">
+                    <h3 class="text-black">Javascript.png</h3>
+                </div>
             </div>
         </section>
 
-        <section>
-            <h2>Em aprendizado</h2>
-            <p>No momento estou aprendendo...</p>
-        </section>
+        <section class="hidden flex flex-col gap-3 bg-neutral-300 border-l-white border-t-white border-r-black border-b-black border-3">
+            
+            <div class="flex justify-between items-center px-2 w-[100%] h-10 bg-gradient-to-r from-blue-800 to-blue-500">
+                <h1 class="text-3xl">Contato</h1>
+                <div class="flex text-2xl">
+                    <div class="flex items-center justify-center text-black bg-neutral-300 h-7 w-7 border-l-white border-t-white border-r-black border-b-black border-2">_</div>
+                    <div class="flex items-center justify-center text-black bg-neutral-300 h-7 w-7 border-l-white border-t-white border-r-black border-b-black border-2">□</div>
+                    <div class="flex items-center justify-center text-black bg-neutral-300 h-7 w-7 border-l-white border-t-white border-r-black border-b-black border-2">x</div>
+                </div>
+            </div>
 
-        <section class="flex flex-col gap-3">
-            <h2 class="text-5xl text-center">Contato</h2>
-            <form action="">
+            <form class="flex flex-col text-black" action="">
                 <label for="email">E-mail</label>
-                <input id="email" type="email">
+                <input class="bg-white border-t-black border-l-black border-r-white border-b-white border-2" id="email" type="email">
 
                 <label for="subject">Assunto</label>
-                <input id="subject" type="text">
+                <input class="bg-white border-t-black border-l-black border-r-white border-b-white border-2"  id="subject" type="text">
 
                 <label for="message">Mensagem</label>
-                <input id="message" type="text">
+                <textarea class="h-50 bg-white border-t-black border-l-black border-r-white border-b-white border-2"  id="message"></textarea>
+
+                <button class="my-3 bg-neutral-300 border-t-white border-l-white border-r-black border-b-black text-black border-2 cursor-pointer">
+                    <div class="py-1 px-4 m-0.5 border-none border-gray-600 hover:border-dashed border-2">
+                        Enviar
+                    </div>
+                </button>
             </form>
         </section>
+
+        <script src="assets/scripts.js"></script>
     </main>
 </body>
 </html>
