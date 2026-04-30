@@ -15,138 +15,124 @@
     </style>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
-<body class="bg-neutral-800 bg-[url(images/xp.jpg)] bg-cover bg-center bg-no-repeat text-white font-vt323">
-    <main class="m-auto container flex flex-col gap-7">
-
-        <section class="flex flex-col gap-3 items-center text-2xl text-center bg-neutral-300 border-solid border-3 border-l-white border-t-white border-r-black border-b-black m-3">
-            <div class="flex justify-between items-center px-2 w-[100%] h-10 bg-gradient-to-r from-blue-800 to-blue-500">
-                <h1 class="text-3xl">Sobre mim</h1>
-                <div class="flex text-2xl">
-                    <div class="flex items-center justify-center text-black bg-neutral-300 h-7 w-7 border-l-white border-t-white border-r-black border-b-black border-2">_</div>
-                    <div class="flex items-center justify-center text-black bg-neutral-300 h-7 w-7 border-l-white border-t-white border-r-black border-b-black border-2">□</div>
-                    <div class="flex items-center justify-center text-black bg-neutral-300 h-7 w-7 border-l-white border-t-white border-r-black border-b-black border-2">x</div>
-                </div>
-            </div>
-            <img class="hidden w-50" src="images/avatar.png" alt="avatar">
-            <h1 class="text-black text-6xl">Raphael Melo</h1>
-            <p class="text-black m-2">Olá! Me chamo Raphael e estou iniciando no desenvolvimento web. Principalmente na parte do back-end. Aqui você poderá encontrar alguns dos meus trabalhos.</p>
-
-            <div class="flex gap-10 pb-8">
-                <a href="https://github.com/sattuas">
-                    <img class="w-15" src="images/github.svg" alt="">
-                </a>
-                <a href="">
-                    <img class="w-15" src="images/linkedin.svg" alt="">
-                </a>
-                <a href="mailto:devraphamelo@gmail.com">
-                    <img class="w-15" src="images/email.svg" alt="">
-                </a>
-                <a href="https://wa.me/5522999165488" target="_blank">
-                    <img class="w-15" src="images/whatsapp.svg" alt="">
-                </a>
-            </div>
-        </section>
-
-        <section class="flex flex-col gap-6 bg-neutral-300 border-l-white border-t-white border-r-black border-b-black border-3 pb-10 m-3">
-            
-            <div class="flex justify-between items-center px-2 w-[100%] h-10 bg-gradient-to-r from-blue-800 to-blue-500">
-                <h1 class="text-3xl">Projetos</h1>
-                <div class="flex text-2xl">
-                    <div class="flex items-center justify-center text-black bg-neutral-300 h-7 w-7 border-l-white border-t-white border-r-black border-b-black border-2">_</div>
-                    <div class="flex items-center justify-center text-black bg-neutral-300 h-7 w-7 border-l-white border-t-white border-r-black border-b-black border-2">□</div>
-                    <div class="flex items-center justify-center text-black bg-neutral-300 h-7 w-7 border-l-white border-t-white border-r-black border-b-black border-2">x</div>
-                </div>
-            </div>
-
-            <div class="project-text m-auto flex flex-col items-center p-5 gap-5 bg-white border-t-black border-l-black border-r-white border-b-white border-2 text-black text-xl">
-                <img class="w-100 border-3 border-l-white border-t-white border-b-black border-r-black" src="images/pw_generator_interface.png" alt="">
-                <h3 class="text-4xl text-blue-400 hover:text-blue-200 underline"><a href="https://github.com/sattuas/password_generator" target="_blank">Gerador de Senhas</a></h3>
-
-                <p class="hidden">Desenvolvi um gerador de senhas em Python com interface gráfica utilizando Tkinter. A aplicação permite ao usuário personalizar completamente a geração de senhas, escolhendo os tipos de caracteres (letras, números e símbolos) e definindo o tamanho desejado.</p>
-
-                <p class="hidden">Implementei uma lógica própria para garantir maior consistência e segurança, assegurando que a senha gerada contenha pelo menos um caractere de cada tipo selecionado pelo usuário. Além disso, o sistema possui validações, como tamanho mínimo de 6 caracteres, evitando combinações fracas.</p>
-
-                <p class="hidden">A interface foi projetada para ser simples e intuitiva, incluindo funcionalidades como cópia rápida da senha gerada para a área de transferência, melhorando a experiência de uso.</p>
-
-                <button class="bg-neutral-300 border-t-white border-l-white border-r-black border-b-black text-black border-2 cursor-pointer">
-                    <div id="readmore" class="py-1 px-4 m-0.5 border-transparent hover:border-gray-600 hover:border-dashed border-2">
-                        Ler mais...
+<body class="bg-neutral-900 text-white p-5">
+    <main class="mx-auto container">
+            <section class="bg-neutral-700 rounded-2xl p-5 mb-5">
+                <div class="flex gap-10 items-center">
+                    <div class="w-35 h-35 rounded-full bg-black">
+                        <img src="images/icons/logo.png" alt="">
                     </div>
-                </button>
-
-            </div>
-        </section>
-
-        <section class="flex flex-col gap-6 bg-neutral-300 border-l-white border-t-white border-r-black border-b-black border-3 pb-10 m-3">
-            <div class="flex justify-between items-center px-2 w-[100%] h-10 bg-gradient-to-r from-blue-800 to-blue-500">
-                <h1 class="text-3xl">Habilidades</h1>
-                <div class="flex text-2xl">
-                    <div class="flex items-center justify-center text-black bg-neutral-300 h-7 w-7 border-l-white border-t-white border-r-black border-b-black border-2">_</div>
-                    <div class="flex items-center justify-center text-black bg-neutral-300 h-7 w-7 border-l-white border-t-white border-r-black border-b-black border-2">□</div>
-                    <div class="flex items-center justify-center text-black bg-neutral-300 h-7 w-7 border-l-white border-t-white border-r-black border-b-black border-2">x</div>
-                </div>
-            </div>
-            <div class="m-auto container grid grid-cols-3 grid-row-3 lg:grid-cols-6 lg:grid-row-6 place-items-center gap-10">
-                <a href="https://drive.google.com/file/d/1zvr2KzbbaJ6QLNXhtosfOC59ikHfxQrJ/view?usp=sharing" target="_blank">
-                    <div class="flex flex-col items-center max-w-40 p-5 border-transparent border-2 hover:border-solid hover:border-black hover:border-2">
-                        <img class="w-20" src="images/python.svg" alt="">
-                        <h3 class="text-black">Python.png</h3>
+                    <div class="flex flex-col items-center0">
+                        <h1 class="text-3xl">Raphael Melo</h1>
+                        <p class="bg-neutral-600 p-2 rounded-xl mt-2 w-fit">Desenvolvedor Web</p>
                     </div>
-                </a>
-                <div class="flex flex-col items-center max-w-40 p-5 border-transparent border-2 hover:border-solid hover:border-black hover:border-2">
-                    <img class="w-20" src="images/django.svg" alt="">
-                    <h3 class="text-black">Django.png</h3>
                 </div>
-                <div class="flex flex-col items-center max-w-40 p-5 border-transparent border-2 hover:border-solid hover:border-black hover:border-2">
-                    <img class="w-20" src="images/laravel.svg" alt="">
-                    <h3 class="text-black">Laravel.png</h3>
-                </div>
-                <a href="https://drive.google.com/file/d/1yocGPza520Z8HYKQDjfBTbtcBP5UaiZv/view?usp=drive_link" target="_blank">
-                    <div class="flex flex-col items-center max-w-40 p-5 border-transparent border-2 hover:border-solid hover:border-black hover:border-2">
-                        <img class="w-20" src="images/php.svg" alt="">
-                        <h3 class="text-black">PHP.png</h3>
+
+                <div class="m-auto h-0.5 w-[90%] my-4 bg-neutral-800"></div>
+
+                <address class="flex flex-col">
+                    <div class="group">
+                        <a href="mailto:devraphamelo@gmail.com" target="_blank">
+                            <div class="flex flex-wrap items-center gap-3 h-fit w-fit">
+                                <div>
+                                    <img class="w-15" src="images/icons/email2.svg" alt="">
+                                </div>
+                                <div class="transition-all duration-300 ease-in-out group-hover:text-cyan-300">
+                                    <h3 class="">EMAIL</h3>
+                                    <p>devraphamelo@gmail.com</p>
+                                </div>
+                            </div>
+                            <div class="w-20 h-1 bg-cyan-300 mb-5 mt-1 transition-all duration-300 ease-in-out group-hover:w-50"></div>
+                        </a>
                     </div>
-                </a>
-                <div class="flex flex-col items-center max-w-40 p-5 border-transparent border-2 hover:border-solid hover:border-black hover:border-2">
-                    <img class="w-20" src="images/mysql.svg" alt="">
-                    <h3 class="text-black">Mysql.png</h3>
-                </div>
-                <div class="flex flex-col items-center max-w-40 p-5 border-transparent border-2 hover:border-solid hover:border-black hover:border-2">
-                    <img class="w-20" src="images/javascript.svg" alt="">
-                    <h3 class="text-black">Javascript.png</h3>
-                </div>
-            </div>
-        </section>
 
-        <section class="hidden flex flex-col gap-3 bg-neutral-300 border-l-white border-t-white border-r-black border-b-black border-3">
-            
-            <div class="flex justify-between items-center px-2 w-[100%] h-10 bg-gradient-to-r from-blue-800 to-blue-500">
-                <h1 class="text-3xl">Contato</h1>
-                <div class="flex text-2xl">
-                    <div class="flex items-center justify-center text-black bg-neutral-300 h-7 w-7 border-l-white border-t-white border-r-black border-b-black border-2">_</div>
-                    <div class="flex items-center justify-center text-black bg-neutral-300 h-7 w-7 border-l-white border-t-white border-r-black border-b-black border-2">□</div>
-                    <div class="flex items-center justify-center text-black bg-neutral-300 h-7 w-7 border-l-white border-t-white border-r-black border-b-black border-2">x</div>
-                </div>
-            </div>
 
-            <form class="flex flex-col text-black" action="">
-                <label for="email">E-mail</label>
-                <input class="bg-white border-t-black border-l-black border-r-white border-b-white border-2" id="email" type="email">
-
-                <label for="subject">Assunto</label>
-                <input class="bg-white border-t-black border-l-black border-r-white border-b-white border-2"  id="subject" type="text">
-
-                <label for="message">Mensagem</label>
-                <textarea class="h-50 bg-white border-t-black border-l-black border-r-white border-b-white border-2"  id="message"></textarea>
-
-                <button class="my-3 bg-neutral-300 border-t-white border-l-white border-r-black border-b-black text-black border-2 cursor-pointer">
-                    <div class="py-1 px-4 m-0.5 border-none border-gray-600 hover:border-dashed border-2">
-                        Enviar
+                    <div class="group">
+                        <a href="https://wa.me/5522999165488" target="_blank">
+                            <div class="flex items-center gap-3">
+                                <div>
+                                    <img class="w-15" src="images/icons/whatsapp.svg" alt="">
+                                </div>
+                                <div class="transition-all duration-300 ease-in-out group-hover:text-cyan-300">
+                                    <h3>WhatsApp</h3>
+                                    <p>+55 (22) 99916-5488</p>
+                                </div>
+                            </div>
+                            <div class="w-20 h-1 bg-cyan-300 mb-5 mt-2 transition-all duration-300 ease-in-out group-hover:w-50"></div>
+                        </a>
                     </div>
-                </button>
-            </form>
-        </section>
+                </address>
 
+                <div class="m-auto h-0.5 w-[90%] my-4 bg-neutral-800"></div>
+
+                <div class="flex justify-center gap-5">
+                    <a href="https://www.linkedin.com/in/raphael-melo-215ab7404/" target="_blank">
+                        <img class="w-15" src="images/icons/linkedin.svg" alt="">
+                    </a>
+                    <a href="https://github.com/sattuas" target="_blank">
+                        <img class="w-15" src="images/icons/github.svg" alt="">
+                    </a>
+                </div>
+            </section>
+
+            <section class="bg-neutral-700 rounded-2xl p-5 mb-5">
+
+                <div class="flex flex-col mb-5">
+                    <h2 class="text-3xl">Sobre mim</h2>
+                    <div class="w-20 h-1 bg-cyan-300 mb-5 mt-1"></div>
+                    <div class="flex flex-col gap-5">
+                        <p>Sou desenvolvedor web com foco em construção de aplicações completas, atuando tanto no front-end quanto no back-end. Tenho experiência prática com HTML, CSS, JavaScript e TypeScript, além de frameworks e ferramentas modernas como Laravel, Django e Tailwind CSS.</p>
+                        <p>No back-end, trabalho com PHP e Python, desenvolvendo APIs, autenticação de usuários e integração com bancos de dados como MySQL e PostgreSQL. Também utilizo Git/GitHub para versionamento e organização de projetos.</p>
+                        <p>Mesmo sem experiência profissional formal, venho desenvolvendo projetos próprios que simulam cenários reais, aplicando boas práticas de código, organização e estrutura de sistemas.</p>
+                    </div>
+                </div>
+
+                <div class="m-auto h-0.5 w-[90%] my-4 bg-neutral-800"></div>
+
+                <div class="flex flex-col">
+                    <h2 class="text-3xl">Habilidades</h2>
+                    <div class="w-20 h-1 bg-cyan-300 mb-5 mt-1"></div>
+
+                    <div class="grid grid-cols-2 place-items-center gap-6">
+                        <img class="w-40 p-5 rounded-xl duration-200 hover:bg-cyan-300" src="images/python.svg" alt="">
+                        <img class="w-40 p-5 rounded-xl duration-200 hover:bg-cyan-300" src="images/django.svg" alt="">
+                        <img class="w-40 p-5 rounded-xl duration-200 hover:bg-cyan-300" src="images/php.svg" alt="">
+                        <img class="w-40 p-5 rounded-xl duration-200 hover:bg-cyan-300" src="images/laravel.svg" alt="">
+                        <img class="w-40 p-5 rounded-xl duration-200 hover:bg-cyan-300" src="images/javascript.svg" alt="">
+                        <img class="w-40 p-5 rounded-xl duration-200 hover:bg-cyan-300" src="images/mysql.svg" alt="">
+                        <img class="w-40 p-5 rounded-xl duration-200 hover:bg-cyan-300" src="images/" alt="">
+                    </div>
+                </div>
+
+            </section>
+
+            <section class="bg-neutral-700 rounded-2xl p-5">
+                <h2 class="text-3xl mb-5">Projetos</h2>
+
+                <div class="bg-neutral-900 rounded-2xl">
+                    <div class="bg-cyan-400 rounded-t-2xl py-2 text-lg text-center">
+                        <h3>Gerador de Senha</h3>
+                    </div>
+
+                    <div class="flex flex-col p-5 gap-5">
+                        <img class="w-150" src="images/pw_generator_interface.png" alt="">
+                        <p>Desenvolvi um gerador de senhas em Python com interface gráfica utilizando Tkinter. A aplicação permite ao usuário personalizar completamente a geração de senhas, escolhendo os tipos de caracteres (letras, números e símbolos) e definindo o tamanho desejado.</p>
+                        <p>Implementei uma lógica própria para garantir maior consistência e segurança, assegurando que a senha gerada contenha pelo menos um caractere de cada tipo selecionado pelo usuário. Além disso, o sistema possui validações, como tamanho mínimo de 6 caracteres, evitando combinações fracas.</p>
+                        <p>A interface foi projetada para ser simples e intuitiva, incluindo funcionalidades como cópia rápida da senha gerada para a área de transferência, melhorando a experiência de uso.</p>
+
+                    <ul class="flex gap-3">
+                        <li class="bg-black py-2 px-3 rounded-xl border-cyan-300 border-2">Python</li>
+                        <li class="bg-black py-2 px-3 rounded-xl border-cyan-300 border-2">Tkinter</li>
+                    </ul>
+
+                    <a class="flex items-center gap-3 bg-black w-50 h-15 py-2 px-5 rounded-2xl border-white border-2 transition-all duration-300 ease-in-out hover:border-cyan-300" href="https://github.com/sattuas/password_generator">
+                        <img class="w-10" src="images/icons/github.svg" alt="">
+                        <p>Código Fonte</p>
+                    </a>
+                </div>
+                    </div>
+
+            </section>
         <script src="assets/scripts.js"></script>
     </main>
 </body>
